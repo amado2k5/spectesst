@@ -5,6 +5,13 @@
 **Status**: Draft
 **Input**: User description: "Build an application that can help me organize my photos in separate photo albums. Albums are grouped by date and can be re-organized by dragging and dropping on the main page. Albums are never in other nested albums. Within each album, photos are previewed in a tile-like interface."
 
+
+## Clarifications
+### Session 2025-09-24
+- Q: How should the system handle two albums with the same date? → A: Merge albums with same date into one
+- Q: How should the system handle very large albums (performance and UI behavior)? → A: Paginate photos within the album
+- Q: How should the system display photos with missing metadata? → A: Prompt user to enter missing metadata
+
 ## Execution Flow (main)
 ```
 1. Parse user description from Input
@@ -13,7 +20,7 @@
    → Actions: Organize photos, create albums, group by date, drag-and-drop reordering, preview photos
    → Data: Albums, photos, album date, photo metadata
    → Constraints: No nested albums, tile-like preview, albums grouped by date
-3. No major ambiguities detected. If photo metadata details or drag-and-drop behaviors need clarification, mark in next phase.
+3. Clarification: Albums with the same date are merged into one.
 4. Fill User Scenarios & Testing section
 5. Generate Functional Requirements
 6. Identify Key Entities
@@ -33,9 +40,9 @@ A user opens the application and sees their photo albums grouped by date. The us
 2. **Given** an album, **When** the user opens it, **Then** all photos are displayed in a tile-like preview grid.
 
 ### Edge Cases
-- What happens if two albums have the same date? [NEEDS CLARIFICATION: How to handle duplicate dates]
-- How does the system handle very large albums? [NEEDS CLARIFICATION: Performance and UI behavior]
-- What if a photo is missing metadata? [NEEDS CLARIFICATION: Fallback display]
+- If two albums have the same date, they are merged into one album.
+- For very large albums, photos are paginated within the album.
+- If a photo is missing metadata, the system prompts the user to enter the missing metadata.
 
 ## Requirements
 
@@ -45,9 +52,9 @@ A user opens the application and sees their photo albums grouped by date. The us
 - **FR-003**: System MUST prevent albums from being nested within other albums.
 - **FR-004**: System MUST display photos in a tile-like preview grid within each album.
 - **FR-005**: System MUST persist album order and grouping.
-- **FR-006**: System MUST handle duplicate album dates. [NEEDS CLARIFICATION]
-- **FR-007**: System MUST handle large albums efficiently. [NEEDS CLARIFICATION]
-- **FR-008**: System MUST display photos with missing metadata gracefully. [NEEDS CLARIFICATION]
+- **FR-006**: If two albums have the same date, they MUST be merged into one album.
+- **FR-007**: For very large albums, photos MUST be paginated within the album.
+- **FR-008**: If a photo is missing metadata, the system MUST prompt the user to enter the missing metadata.
 
 ### Key Entities
 - **Album**: Represents a collection of photos grouped by date. Attributes: album_id, date, name, order, photos.
