@@ -1,50 +1,46 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# timelineThis Constitution
+
+<!--
+Sync Impact Report
+Version change: 1.0.0 → 1.1.0
+Modified principles: All replaced with new focus areas
+Added sections: Additional Constraints, Development Workflow
+Removed sections: None
+Templates requiring updates:
+✅ plan-template.md (Constitution Check aligns)
+✅ spec-template.md (Requirements/testability aligns)
+✅ tasks-template.md (Task categories reflect new principles)
+⚠ No commands/agent files found to update
+Follow-up TODOs:
+TODO(RATIFICATION_DATE): Set original ratification date if known
+-->
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Code Quality
+All code MUST adhere to strict linting, formatting, and documentation standards. Every module and function MUST be clear, maintainable, and reviewed before merging. No code is accepted without rationale and purpose.
+Rationale: High code quality ensures maintainability, reduces bugs, and supports team scalability.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Testing Standards
+Test-Driven Development (TDD) is mandatory. All features MUST have unit, integration, and regression tests. No code is merged unless all tests pass and coverage meets the project threshold. Red-Green-Refactor cycle is strictly enforced.
+Rationale: Rigorous testing prevents regressions and ensures reliability for users and developers.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. User Experience Consistency
+All user-facing features MUST follow established design patterns and interaction guidelines. Consistent terminology, navigation, and feedback are required across all interfaces. Accessibility and usability are non-negotiable.
+Rationale: Consistency builds user trust and reduces learning curve.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Performance Requirements
+All code MUST meet defined performance benchmarks. Features are profiled and optimized before release. Any degradation triggers review and remediation before deployment.
+Rationale: Performance is essential for user satisfaction and scalability.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Additional Constraints
+All contributors MUST comply with the technology stack and security requirements defined in project documentation. Deployment policies and compliance standards are reviewed quarterly.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+Code review is mandatory for all changes. Quality gates include linting, testing, and design review. Deployment requires approval from at least two maintainers.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution supersedes all other practices. Amendments require documentation, approval, and a migration plan. All PRs and reviews MUST verify compliance with principles. Complexity must be justified. Use project documentation for runtime development guidance.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.1.0 | **Ratified**: TODO(RATIFICATION_DATE) | **Last Amended**: 2025-09-24
